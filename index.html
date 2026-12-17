@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박준 · IT 기획 포트폴리오</title>
+<meta name="description" content="현장의 재확인과 헛걸음을 측정 가능한 개선으로 바꾸는 IT 기획자 박준의 포트폴리오">
+<style>
+  :root { --navy:#1B2A41; --ink:#1F2933; --muted:#5B6B73; --teal:#0F8B8D; --coral:#E4572E; --card:#F3F6F7; --line:#D9E2E5; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif; color:var(--ink); line-height:1.65; background:#fff; }
+  a { color:var(--teal); }
+  .wrap { max-width:1040px; margin:0 auto; padding:0 24px; }
+  header { background:var(--navy); color:#fff; padding:72px 0 64px; }
+  header .kicker { color:#8FD3D4; font-weight:700; letter-spacing:.02em; }
+  header h1 { font-size:clamp(28px,4.4vw,44px); line-height:1.25; margin:12px 0 16px; }
+  header p { color:#C9D6DF; margin:0 0 28px; font-size:17px; }
+  .btns { display:flex; flex-wrap:wrap; gap:12px; }
+  .btn { display:inline-block; padding:12px 20px; border-radius:8px; font-weight:700; text-decoration:none; }
+  .btn.primary { background:var(--coral); color:#fff; }
+  .btn.ghost { border:1px solid #8FD3D4; color:#fff; }
+  section { padding:56px 0 8px; }
+  h2 { font-size:26px; margin:0 0 8px; }
+  .lead { color:var(--muted); margin:0 0 24px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; }
+  .stat { background:var(--card); border-radius:12px; padding:20px 22px; }
+  .stat b { display:block; color:var(--coral); font-size:22px; margin-bottom:6px; }
+  .stat span { color:var(--muted); font-size:14px; }
+  .proj { display:grid; grid-template-columns:1.1fr 1fr; gap:28px; align-items:center; padding:28px 0; border-top:1px solid var(--line); }
+  .proj:first-of-type { border-top:none; }
+  .proj img { width:100%; border:1px solid var(--line); border-radius:10px; }
+  .tag { color:var(--teal); font-weight:700; font-size:14px; }
+  .proj h3 { font-size:21px; margin:4px 0 8px; line-height:1.4; }
+  .meta { color:var(--muted); font-size:14px; margin:0 0 10px; }
+  .proj ul { margin:0; padding-left:20px; }
+  .proj li { margin-bottom:4px; }
+  table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { background:var(--navy); color:#fff; }
+  footer { margin-top:56px; padding:32px 0 48px; background:var(--card); color:var(--muted); font-size:14px; }
+  @media (max-width:760px) { .proj { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="kicker">IT 기획 포트폴리오 · KT AIVLE School 10기 DX 트랙</div>
+    <h1>현장의 재확인과 헛걸음을<br>측정 가능한 개선으로 바꾸는 IT 기획자, 박준</h1>
+    <p>As-Is/To-Be로 문제를 정의하고, KPI와 검증표로 끝까지 확인합니다.</p>
+    <div class="btns">
+      <a class="btn primary" href="park-jun-it-planning-portfolio.pdf">포트폴리오 PDF 보기</a>
+      <a class="btn ghost" href="https://github.com/parkjun01/able-workspace">3차 코드</a>
+      <a class="btn ghost" href="https://github.com/parkjun01/aivle-study-helper">4차 코드</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>한눈에 보기</h2>
+    <p class="lead">문제를 정의하고, 숫자로 재고, 검토로 끝까지 확인합니다.</p>
+    <div class="stats">
+      <div class="stat"><b>데이터 1개 → 고객 3곳</b><span>같은 초전도체 데이터를 세 고객의 서로 다른 질문으로 재정의 (2차, 내 아이디어)</span></div>
+      <div class="stat"><b>팀원 3명 → 서비스 1개</b><span>팀원 기능을 하나의 학습 도우미로 통합, 교육생 화면 8개 + 관리자 화면 (4차, 기여도 80%)</span></div>
+      <div class="stat"><b>조장 2회 · 발표 2회</b><span>1·2차 조장으로 방향과 목차를 잡고, 3·4차는 통합한 서비스를 직접 시연</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>대표 프로젝트</h2>
+    <p class="lead">자세한 문제 정의, 판단, 결과는 PDF에 있습니다.</p>
+
+    <div class="proj">
+      <img src="assets/p1-04.png" alt="6차 프로젝트 문제 정의와 As-Is/To-Be 슬라이드">
+      <div>
+        <div class="tag">6차 · 에너지·시설 관리</div>
+        <h3>야간 순찰 60분을 문자 1건으로 줄이는 전력 낭비 공간 알림 API</h3>
+        <p class="meta">2026.12.04 ~ 12.08 · 4인 · 검토 · 타임키퍼 · 기여도 30%</p>
+        <ul>
+          <li>간헐적인 요청이라 상시 서버 대신 서버리스 선택 (월 $35.41 → $3.74 견적)</li>
+          <li>정보보안팀을 처음부터 이해관계자로 넣어 "사람 정보 미저장" 원칙 합의</li>
+          <li>실제 AWS 시험 6/6 통과, 팀 검토 미비점 13건 중 12건 보완 후 재검증</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="proj">
+      <img src="assets/p2_scatter.png" alt="회귀 모델 실제값 대비 예측값 산점도, 개선 전후 비교">
+      <div>
+        <div class="tag">2차 · 데이터 기반 문제 정의</div>
+        <h3>같은 데이터, 세 가지 비즈니스 질문</h3>
+        <p class="meta">2026.10.19 ~ 10.20 · 조장 · 가상 고객 3곳 설정은 내 아이디어</p>
+        <ul>
+          <li>연구소(회귀): 평균 오차 7.07K → 6.33K (−10.5%)</li>
+          <li>전력 사업단(분류): 판정 기준 조정으로 놓친 적격 소재 115 → 78개</li>
+          <li>기기 제조사(멀티태스크): 파라미터 −44%, 배포·관리 대상 2개 → 1개</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="proj">
+      <img src="assets/p4_inquiry.png" alt="학습 도우미의 담당자 문의 화면">
+      <div>
+        <div class="tag">4차 · 교육 서비스</div>
+        <h3>근거 없는 답은 하지 않는 AIVLE School 학습 도우미</h3>
+        <p class="meta">2026.11.16 ~ 11.17 · 첫 구현안 작성 → 팀원 기능 통합 · 발표 · 기여도 80%</p>
+        <ul>
+          <li>근거가 없으면 "백서에서 확인할 수 없습니다"라고만 답하고 근거 페이지 표기</li>
+          <li>답할 수 없는 질문은 담당자 문의로 연결</li>
+          <li>팀원 3명의 구현을 하나로 통합: 1,179줄 → 3,836줄 · <a href="https://github.com/parkjun01/aivle-study-helper">코드 보기</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="proj">
+      <img src="assets/p3_home.png" alt="음성 AI 개인비서 에이블의 홈 화면">
+      <div>
+        <div class="tag">3차 · 업무 자동화</div>
+        <h3>음성 AI 개인비서 '에이블': 실패해도 답변은 남는 업무 작업공간</h3>
+        <p class="meta">2026.11.03 ~ 11.05 · 서기 · 구현 통합 · 발표 · 기여도 80%</p>
+        <ul>
+          <li>답변을 먼저 보여 주고 업무 추출·결과물 생성은 따로 처리</li>
+          <li>어느 단계에서 실패했는지 표시, 메일 의도가 확인되지 않으면 미발송</li>
+          <li>화면 7개, 모듈 5개 · <a href="https://github.com/parkjun01/able-workspace">코드 보기</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>IT 기획 업무와 근거 경험</h2>
+    <table>
+      <tr><th>IT 기획 업무</th><th>근거가 되는 경험</th></tr>
+      <tr><td>문제 정의 · 고객 분석</td><td>긴급 재고 요청 사건 타임라인과 5W1H로 배정 지연 원인 정의(5차), 같은 데이터를 고객 3곳의 질문으로 재정의(2차)</td></tr>
+      <tr><td>이해관계자 조율</td><td>정보보안팀을 초기에 넣어 "사람 정보 미저장" 원칙 합의(6차)</td></tr>
+      <tr><td>KPI 설계</td><td>현재값·목표·측정 방법을 맞춘 KPI 4개(5차), 5개(6차)</td></tr>
+      <tr><td>요구사항 우선순위</td><td>MoSCoW 21개 항목 분류(6차), 필수/부가 기능 분리(4차)</td></tr>
+      <tr><td>QA · 검증</td><td>검토 담당 2회, 미비점 13건 중 12건 보완 후 재검증(6차)</td></tr>
+    </table>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">박준 · parkjun0104@gmail.com · 화면 캡처는 로컬에서 다시 실행해 찍었으며, 일부 수치는 교육용 가상 데이터와 가정치입니다(PDF에 표기).</div>
+</footer>
+</body>
+</html>
